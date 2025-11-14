@@ -1,0 +1,13 @@
+console.log('Website Analytics Backend Services');
+console.log('=====================================');
+console.log('Available services:');
+console.log('1. Ingestion Service (Port 3000) - POST /event');
+console.log('2. Processing Service - Background worker');
+console.log('3. Reporting Service (Port 3002) - GET /stats');
+console.log('');
+console.log('To start services:');
+console.log('npm run ingest     # Start ingestion service');
+console.log('npm run process    # Start processing service');
+console.log('npm run report     # Start reporting service');
+console.log('');
+console.log('All services can be run simultaneously.');

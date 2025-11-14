@@ -1,0 +1,29 @@
+{
+  "name": "backend1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "combined": "node src/services/combined-service.js",
+    "ingest": "node src/services/ingestion-service.js",
+    "process": "node src/services/processing-service.js",
+    "report": "node src/services/reporting-service.js",
+    "test-db": "node src/test/database-test.js",
+    "test-integration": "node src/test/integration-test.js",
+    "create-db": "node create-db.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^5.1.0",
+    "pg": "^8.11.3",
+    "redis": "^5.9.0",
+    "sqlite3": "^5.1.7"
+  }
+}
